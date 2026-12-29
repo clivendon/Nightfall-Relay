@@ -7,35 +7,35 @@
 
 <p align="center"><strong>Start a task on your PC. Check on it from your phone.</strong><br>Talk or type, use a local model or a cloud provider, and pick up the same conversation on Android.</p>
 
-The latest public installers still say **Nightfall Relay**. You can keep your existing installation and phone pairing.
+Nightfall Relay is now **Nightfall Cortex**. You can keep your existing installation and phone pairing.
 
 ## Start here
 
 **Install Nightfall Cortex on your computer first.** Choose your download below. You can skip the green Code button and the source files above.
 
 <p align="center">
-<a href="https://github.com/clivendon/Nightfall-Relay/releases/download/nightfall-v1.1.28/Nightfall-Relay-Windows-x64.zip"><img src="community/brand/download-windows.svg" alt="Download for Windows" width="255"></a>
-<a href="https://github.com/clivendon/Nightfall-Relay/releases/download/nightfall-v1.1.28/Nightfall-Relay-Linux-x64.tar.gz"><img src="community/brand/download-linux.svg" alt="Download for Linux" width="255"></a>
-<a href="https://github.com/clivendon/Nightfall-Relay/releases/download/sable-android-v0.2.21/Nightfall-Relay.apk"><img src="community/brand/download-android.svg" alt="Get the experimental Android app" width="255"></a>
+<a href="https://github.com/clivendon/Nightfall-Cortex/releases/download/nightfall-v1.1.29/Nightfall-Cortex-Windows-x64.zip"><img src="community/brand/download-windows.svg" alt="Download for Windows" width="255"></a>
+<a href="https://github.com/clivendon/Nightfall-Cortex/releases/download/nightfall-v1.1.29/Nightfall-Cortex-Linux-x64.tar.gz"><img src="community/brand/download-linux.svg" alt="Download for Linux" width="255"></a>
+<a href="https://github.com/clivendon/Nightfall-Cortex/releases/download/sable-android-v0.2.23/Nightfall-Cortex.apk"><img src="community/brand/download-android.svg" alt="Get the experimental Android app" width="255"></a>
 </p>
 
-**Experimental downloads** · Desktop 1.1.28 for x64 PCs · Android 0.2.21 for Android 8 and up
+**Experimental downloads** · Desktop 1.1.29 for x64 PCs · Android 0.2.23 for Android 8 and up
 
-The desktop installers are unsigned. Native Windows testing is pending. The Android app is signed and needs a paired computer. [Desktop checksums](https://github.com/clivendon/Nightfall-Relay/releases/tag/nightfall-v1.1.28) · [Android checksums](https://github.com/clivendon/Nightfall-Relay/releases/tag/sable-android-v0.2.21)
+The desktop installers are unsigned. Native Windows testing is pending. The Android app is signed and needs a paired computer. [Desktop checksums](https://github.com/clivendon/Nightfall-Cortex/releases/tag/nightfall-v1.1.29) · [Android checksums](https://github.com/clivendon/Nightfall-Cortex/releases/tag/sable-android-v0.2.23)
 
 ### Windows 10 or 11
 
-1. Open **Downloads**. Right-click **Nightfall-Relay-Windows-x64.zip** and choose **Extract All → Extract**.
+1. Open **Downloads**. Right-click **Nightfall-Cortex-Windows-x64.zip** and choose **Extract All → Extract**.
 2. Open the new folder. Double-click **Install.cmd**. Windows may show the file as **Install**. Press **Y** then **Enter** for a desktop shortcut, or just **Enter** to skip it.
-3. When setup says **Installed**, open the Start menu and choose **Nightfall Relay**. The separate **Nightfall Relay Connect** shortcut is for pairing and account setup.
+3. When setup says **Installed**, open the Start menu and choose **Nightfall Cortex**. The separate **Nightfall Cortex Connect** shortcut is for pairing and account setup.
 
 [Windows help](community/install/windows/README.md) · [Send your first message](#send-your-first-message)
 
 ### Linux
 
-1. Extract **Nightfall-Relay-Linux-x64.tar.gz**. Open the folder containing **install.sh**.
+1. Extract **Nightfall-Cortex-Linux-x64.tar.gz**. Open the folder containing **install.sh**.
 2. Right-click an empty space in that folder, choose **Open Terminal Here** and run `bash install.sh`.
-3. Open **Nightfall Relay** from the application menu.
+3. Open **Nightfall Cortex** from the application menu.
 
 [Linux help](community/install/linux/README.md) · Requires 64-bit x86 Linux with glibc, Bash and Python 3.8 or later.
 
@@ -61,8 +61,8 @@ To switch models, wait for the current task to finish and resolve any pending re
 
 ## Add your Android phone
 
-1. [Download the Android app](https://github.com/clivendon/Nightfall-Relay/releases/download/sable-android-v0.2.21/Nightfall-Relay.apk). If you already have an earlier version, tap **Update**. Keep it installed to preserve pairing. Older versions need this one manual download after the rename.
-2. Open **Nightfall Relay Connect** on your PC. Choose **1** and review the remote access prompt.
+1. [Download the Android app](https://github.com/clivendon/Nightfall-Cortex/releases/download/sable-android-v0.2.23/Nightfall-Cortex.apk). If you already have an earlier version, tap **Update**. Keep it installed to preserve pairing.
+2. Open **Nightfall Cortex Connect** on your PC. Choose **1** and review the remote access prompt.
 3. On Android, tap **Scan pairing QR**, scan the code on your PC and confirm the computer name. Open **Chats**.
 
 Keep your PC awake and your pairing code private. A paired phone can run tasks with your account’s permissions. [Pairing help](community/android/README.md) · [Revoke access](community/PHONE.md#disconnect-or-revoke-access)
