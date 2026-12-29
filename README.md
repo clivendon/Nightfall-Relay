@@ -1,3 +1,6 @@
+> **[Nightfall Cortex has moved to its new home →](https://github.com/clivendon/Nightfall-Cortex)**
+> This repository stays online for existing downloads and Android update checks.
+
 <p align="center"><img src="community/brand/cortex-raven.png" width="112" alt="Green Raven"></p>
 
 <h1 align="center">Nightfall Cortex</h1>
